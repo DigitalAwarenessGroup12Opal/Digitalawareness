@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Parenting News | Research Advocacy</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --blue:#2563eb;
+  --purple:#7c3aed;
+  --pink:#ec4899;
+  --dark:#0f172a;
+  --light:#f8fafc;
+  --gray:#e2e8f0;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Inter', sans-serif;
+  background:var(--light);
+  color:#1e293b;
+  line-height:1.8;
+}
+
+h1,h2,h3{
+  font-family:'Poppins', sans-serif;
+}
+
+section{
+  padding:100px 20px;
+}
+
+.container{
+  max-width:1100px;
+  margin:auto;
+}
+
+.nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  padding:20px;
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  background:rgba(255,255,255,0.75);
+  backdrop-filter:blur(10px);
+  z-index:1000;
+}
+
+.nav a{
+  text-decoration:none;
+  font-weight:600;
+  color:#1e293b;
+}
+
+.nav a:hover{
+  color:var(--blue);
+}
+
+.hero{
+  height:100vh;
+  background:linear-gradient(120deg,#2563eb,#7c3aed,#ec4899);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:white;
+  padding:20px;
+}
+
+.hero h1{
+  font-size:3rem;
+}
+
+.hero p{
+  margin-top:20px;
+  max-width:750px;
+  margin-left:auto;
+  margin-right:auto;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:30px;
+  padding:15px 35px;
+  background:white;
+  color:#2563eb;
+  border-radius:50px;
+  text-decoration:none;
+  font-weight:600;
+  transition:0.3s;
+}
+
+.btn:hover{
+  background:var(--gray);
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:50px;
+  align-items:center;
+}
+
+.card-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:30px;
+  margin-top:40px;
+}
+
+.card{
+  background:white;
+  padding:30px;
+  border-radius:25px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+  transition:0.4s;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+}
+
+.stat{
+  text-align:center;
+  background:white;
+  padding:30px;
+  border-radius:20px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.1);
+}
+
+.stat h2{
+  color:var(--blue);
+  font-size:2rem;
+}
+
+.blue-section{
+  background:linear-gradient(120deg,#dbeafe,#ede9fe);
+}
+
+.pink-section{
+  background:linear-gradient(120deg,#ffe4e6,#fce7f3);
+}
+
+.dark-section{
+  background:var(--dark);
+  color:white;
+  text-align:center;
+}
+
+.gray-section{
+  background:#f1f5f9;
+}
+
+img{
+  width:100%;
+  border-radius:20px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+footer{
+  background:#111827;
+  color:white;
+  text-align:center;
+  padding:40px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="nav">
+<a href="#about">About</a>
+<a href="#method">Method</a>
+<a href="#findings">Findings</a>
+<a href="#guide">Guide</a>
+<a href="#faq">FAQ</a>
+<a href="#team">Team</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+<div>
+<h1>DIGITAL PARENTING NEWS</h1>
+<p>
+A research-based advocacy initiative promoting balanced and responsible 
+digital tool use among young children in Tayud, Consolacion, Cebu.
+This project aims to raise awareness about the impact of screen time 
+on cognitive, emotional, and social development.
+</p>
+<a href="#about" class="btn">Explore the Research</a>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="blue-section">
+<div class="container grid">
+<div>
+<h2>About the Study</h2>
+<p>
+This research investigates how smartphones, tablets, and computers influence early childhood development.
+The study focuses on screen time duration, parental supervision, and behavioral patterns among children.
+Our findings highlight both the educational advantages and developmental concerns associated with digital exposure.
+</p>
+</div>
+<div>
+<img src="https://images.unsplash.com/photo-1603575448360-153f093fd0b0">
+</div>
+</div>
+</section>
+
+<!-- METHODOLOGY -->
+<section id="method">
+<div class="container">
+<h2>Research Methodology</h2>
+<p>
+The study utilized survey questionnaires distributed to parents in the Tayud community.
+Data was gathered regarding children's screen time habits, supervision practices,
+sleep routines, and observed behavioral changes.
+The collected responses were analyzed to determine patterns and correlations.
+</p>
+
+<div class="card-grid">
+<div class="card"><h3>📋 Survey Method</h3><p>Structured questionnaires were used to gather measurable data.</p></div>
+<div class="card"><h3>📊 Data Analysis</h3><p>Responses were categorized and interpreted using descriptive analysis.</p></div>
+<div class="card"><h3>👨‍👩‍👧 Participants</h3><p>Parents of young children residing in Tayud community.</p></div>
+</div>
+</div>
+</section>
+
+<!-- FINDINGS -->
+<section id="findings" class="pink-section">
+<div class="container">
+<h2>Key Findings</h2>
+
+<div class="card-grid">
+<div class="stat"><h2>65%</h2><p>Children use gadgets more than 2 hours daily.</p></div>
+<div class="stat"><h2>40%</h2><p>Experience difficulty sleeping after screen exposure.</p></div>
+<div class="stat"><h2>55%</h2><p>Show reduced outdoor activity participation.</p></div>
+</div>
+
+<div class="card-grid">
+<div class="card"><h3>Educational Benefits</h3><p>Guided use of educational applications improved literacy and problem-solving skills.</p></div>
+<div class="card"><h3>Behavioral Concerns</h3><p>Excessive unsupervised screen time increased irritability and short attention span.</p></div>
+<div class="card"><h3>Health Effects</h3><p>Nighttime exposure to digital screens disrupted sleep patterns.</p></div>
+</div>
+</div>
+</section>
+
+<!-- PARENTAL GUIDE -->
+<section id="guide" class="gray-section">
+<div class="container">
+<h2>Digital Parental Guide</h2>
+<p>
+To promote balanced digital habits, parents are encouraged to establish clear rules,
+monitor content, and create structured routines that limit excessive screen time.
+</p>
+
+<div class="card-grid">
+<div class="card"><h3>1️⃣ Set Clear Limits</h3><p>Establish daily time restrictions appropriate to the child’s age.</p></div>
+<div class="card"><h3>2️⃣ Supervise Content</h3><p>Ensure apps and videos are educational and age-appropriate.</p></div>
+<div class="card"><h3>3️⃣ Encourage Balance</h3><p>Promote outdoor play, reading, and family bonding activities.</p></div>
+<div class="card"><h3>4️⃣ Tech-Free Zones</h3><p>Avoid gadget use during meals and before bedtime.</p></div>
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+<div class="container">
+<h2>Frequently Asked Questions</h2>
+
+<div class="card-grid">
+<div class="card"><h3>How much screen time is recommended?</h3><p>Experts recommend limited and supervised screen time depending on age group.</p></div>
+<div class="card"><h3>Are educational apps beneficial?</h3><p>Yes, when properly selected and supervised, they support learning.</p></div>
+<div class="card"><h3>How can parents reduce overuse?</h3><p>Create schedules, encourage hobbies, and model responsible digital habits.</p></div>
+</div>
+</div>
+</section>
+
+<!-- CALL TO ACTION -->
+<section class="dark-section">
+<div class="container">
+<h2>Join the Digital Parenting Movement</h2>
+<p>
+Let us work together to create a healthier digital environment for children.
+Balanced technology use fosters stronger cognitive, emotional, and social development.
+</p>
+</div>
+</section>
+
+<!-- TEAM -->
+<section id="team">
+<div class="container" style="text-align:center;">
+<h2>Research Team – Grade 12 ICT-CSS</h2>
+<p style="margin-top:20px;">Insert Student Names Here</p>
+<p>Tayud, Consolacion, Cebu</p>
+</div>
+</section>
+
+<footer>
+<p>Academic Research Output | ICT-CSS | Tayud</p>
+</footer>
+
+</body>
+</html>
